@@ -1,0 +1,154 @@
+.result-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  animation: fadeIn 0.5s ease-in;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 700px;
+}
+
+.moves-comparison {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+.move-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.move-icon {
+  font-size: 8.5rem;
+  animation: bounceIn 2.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.computer-icon {
+  animation: bounceIn 2.2s cubic-bezier(0.68, -0.55, 0.265, 1.55) 0.2s;
+  animation-fill-mode: both;
+}
+
+.move-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.vs-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+}
+
+.vs-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 0.75rem 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.result-message {
+  padding: 1rem 2.5rem;
+  border-radius: 15px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  animation: slideUp 0.5s ease-out 0.3s;
+  animation-fill-mode: both;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  min-width: 250px;
+}
+
+.result-message.vitoria {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  color: white;
+}
+
+.result-message.derrota {
+  background: linear-gradient(135deg, #F44336 0%, #da190b 100%);
+  color: white;
+}
+
+.result-message.empate {
+  background: linear-gradient(135deg, #FF9800 0%, #f57c00 100%);
+  color: white;
+}
+
+.result-text {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) rotate(-180deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1) rotate(10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .moves-comparison {
+    gap: 1.5rem;
+  }
+
+  .move-icon {
+    font-size: 3.5rem;
+  }
+
+  .vs-text {
+    font-size: 1.2rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .result-message {
+    font-size: 1.2rem;
+    padding: 0.8rem 1.5rem;
+  }
+
+  .move-label {
+    font-size: 0.9rem;
+  }
+}
+
